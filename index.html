@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opticentro Toluca | Óptica y optometría en el Centro de Toluca</title>
+<meta name="description" content="Óptica y optometría en el Centro de Toluca: examen de la vista, armazones, lentes y lentes de contacto. Calidad, compromiso y garantía. Escríbenos por WhatsApp.">
+<meta name="theme-color" content="#0B0E3D">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Ópticas Opticentro Toluca">
+<meta property="og:title" content="Opticentro Toluca | Tu mundo, en foco">
+<meta property="og:description" content="Examen de la vista, armazones, lentes y lentes de contacto en el Centro de Toluca. Calidad, compromiso y garantía.">
+<meta property="og:image" content="assets/img/fachada-opticentro-toluca.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opticentro Toluca | Óptica y optometría en el Centro de Toluca">
+<meta name="twitter:description" content="Examen de la vista, armazones, lentes y lentes de contacto. Calidad, compromiso y garantía.">
+<meta name="twitter:image" content="assets/img/fachada-opticentro-toluca.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 250' fill='none' stroke='%232E3192' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M368 96C326 44 262 16 192 16 112 16 42 62 42 125s70 109 150 109c70 0 134-28 176-80' stroke-width='22'/%3E%3Cellipse cx='188' cy='125' rx='116' ry='86' stroke-width='20'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('is-ready')},3000);</script>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Optician",
+  "name": "Ópticas Opticentro Toluca",
+  "description": "Óptica y optometría en el Centro de Toluca: servicios de óptica, optometría y contactología. Calidad, Compromiso y Garantía.",
+  "image": "assets/img/fachada-opticentro-toluca.jpg",
+  "logo": "assets/logo-membrete.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nicolás Bravo Sur 117A, Centro",
+    "addressLocality": "Toluca",
+    "addressRegion": "Estado de México",
+    "postalCode": "50000",
+    "addressCountry": "MX"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "16:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": { "@type": "Answer", "text": "Nicolás Bravo Sur 117A, Centro, Toluca, C.P. 50000, bajo un toldo rojo con el nombre de la óptica." } },
+    { "@type": "Question", "name": "¿Cuál es su horario?", "acceptedAnswer": { "@type": "Answer", "text": "Lunes a viernes de 10:00 a 15:00 y de 16:00 a 19:00; sábados de 10:00 a 16:00." } },
+    { "@type": "Question", "name": "¿Qué servicios ofrecen?", "acceptedAnswer": { "@type": "Answer", "text": "Óptica, optometría y contactología." } },
+    { "@type": "Question", "name": "¿Cómo agendo o consulto?", "acceptedAnswer": { "@type": "Answer", "text": "Escríbenos por WhatsApp con tu nombre y lo que necesitas y acordamos tu visita." } },
+    { "@type": "Question", "name": "¿Tienen garantía?", "acceptedAnswer": { "@type": "Answer", "text": "Nuestro lema es Calidad, Compromiso y Garantía; pregunta en tienda por las condiciones de cada producto." } },
+    { "@type": "Question", "name": "¿Puedo ir sin avisar?", "acceptedAnswer": { "@type": "Answer", "text": "Escríbenos por WhatsApp para confirmar disponibilidad antes de venir." } }
+  ]
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Sprite del isotipo (reinterpretación vectorial del logo) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="iso" viewBox="0 0 380 250">
+    <path d="M368 96C326 44 262 16 192 16 112 16 42 62 42 125s70 109 150 109c70 0 134-28 176-80" stroke-width="13"/>
+    <ellipse cx="188" cy="125" rx="116" ry="86" stroke-width="12"/>
+    <path d="M26 78 100 50 72 74 114 70 40 102Z M26 174 100 148 72 172 114 178 38 210Z" fill="currentColor" stroke-width="3"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ CARGADOR ============ -->
+<div id="loader" role="status" aria-live="polite" aria-label="Cargando Opticentro Toluca">
+  <div class="loader__half loader__half--t"></div>
+  <div class="loader__half loader__half--b"></div>
+  <div class="loader__core">
+    <div class="loader__ring">
+      <svg class="loader__iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path pathLength="1" d="M368 96C326 44 262 16 192 16 112 16 42 62 42 125s70 109 150 109c70 0 134-28 176-80" stroke-width="13"/>
+        <ellipse pathLength="1" cx="188" cy="125" rx="116" ry="86" stroke-width="12"/>
+        <path class="loader__arrows" pathLength="1" d="M26 78 100 50 72 74 114 70 40 102Z M26 174 100 148 72 172 114 178 38 210Z" fill="currentColor" stroke-width="3"/>
+      </svg>
+    </div>
+    <p class="loader__word"><b>Opticentro</b> <span>Toluca</span></p>
+    <p class="loader__count">CALIBRANDO · <span id="loaderD">−4.00 D</span></p>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+<!-- ============ NAVEGACIÓN ============ -->
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio" aria-label="Opticentro Toluca, ir al inicio">
+    <svg class="iso brand__iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#iso"/></svg>
+    <span class="brand__t"><b>Opticentro</b> <i>Toluca</i></span>
+  </a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="#enfoque">Enfoque</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#visitanos">Visítanos</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <a class="btn btn--primary btn--sm nav__cta" href="#contacto" data-wa="Hola, quiero agendar mi cita en Opticentro Toluca."><span>Quiero mi cita</span></a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#enfoque"><small>01</small>Enfoque</a>
+    <a href="#servicios"><small>02</small>Servicios</a>
+    <a href="#proceso"><small>03</small>Proceso</a>
+    <a href="#visitanos"><small>04</small>Visítanos</a>
+    <a href="#preguntas"><small>05</small>Preguntas</a>
+    <a href="#contacto"><small>06</small>Contacto</a>
+  </nav>
+  <a class="btn btn--primary menu__cta" href="#contacto" data-wa="Hola, quiero agendar mi cita en Opticentro Toluca."><span>Quiero mi cita</span></a>
+  <p class="menu__lema">Calidad · Compromiso · Garantía</p>
+</div>
+
+<main id="contenido">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <canvas class="hero__canvas" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__rings" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="chip-eyebrow"><span class="dot"></span>Óptica · Optometría · Contactología — Centro de Toluca</p>
+      <div class="hero__titlewrap" id="lupaWrap">
+        <h1 id="h1" class="hero__title">Tu mundo,<br><span class="focus">en foco.</span></h1>
+        <div class="lupa" id="lupa" aria-hidden="true">
+          <div class="lupa__clone hero__title" id="lupaClone"></div>
+          <span class="lupa__glint"></span>
+        </div>
+      </div>
+      <p class="lead hero__lead">Examen de la vista, armazones, lentes y lentes de contacto en el corazón de Toluca. Calidad, compromiso y garantía, con trato de persona a persona.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero agendar mi examen de la vista en Opticentro Toluca." data-magnetic><span>Quiero ver nítido</span></a>
+        <a class="btn btn--ghost" href="#proceso" data-magnetic><span>Mira cómo trabajamos</span></a>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="orbit">
+        <span class="chip chip--1"><i>Optometría</i></span>
+        <span class="chip chip--2"><i>Armazones</i></span>
+        <span class="chip chip--3"><i>Lentes de contacto</i></span>
+      </div>
+      <div class="glasses" id="glasses">
+        <div class="glasses__rig">
+          <svg viewBox="0 0 560 240" fill="none">
+            <defs>
+              <linearGradient id="gStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5559D9"/><stop offset="1" stop-color="#8FD8FF"/></linearGradient>
+              <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FD8FF" stop-opacity=".26"/><stop offset="1" stop-color="#5559D9" stop-opacity=".1"/></linearGradient>
+              <linearGradient id="gGlint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <clipPath id="cLens"><rect x="40" y="50" width="210" height="140" rx="70"/><rect x="310" y="50" width="210" height="140" rx="70"/></clipPath>
+            </defs>
+            <rect x="40" y="50" width="210" height="140" rx="70" fill="url(#gGlass)"/>
+            <rect x="310" y="50" width="210" height="140" rx="70" fill="url(#gGlass)"/>
+            <g clip-path="url(#cLens)"><rect class="glasses__glint" x="-80" y="30" width="90" height="190" fill="url(#gGlint)" transform="skewX(-20)"/></g>
+            <rect x="40" y="50" width="210" height="140" rx="70" stroke="url(#gStroke)" stroke-width="9"/>
+            <rect x="310" y="50" width="210" height="140" rx="70" stroke="url(#gStroke)" stroke-width="9"/>
+            <path d="M250 104Q280 66 310 104" stroke="url(#gStroke)" stroke-width="9" stroke-linecap="round"/>
+            <path d="M42 100 14 78M518 100 546 78" stroke="url(#gStroke)" stroke-width="9" stroke-linecap="round"/>
+            <path d="M14 78 6 120M546 78 554 120" stroke="url(#gStroke)" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span>Desliza</span><i></i></div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track" data-loop>
+      <div class="ticker__set">
+        <span>Calidad</span><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+        <span>Compromiso</span><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+        <span>Garantía</span><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+        <span>Óptica</span><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+        <span>Optometría</span><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+        <span>Contactología</span><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S2 · MANIFIESTO ============ -->
+<section class="manifest curve-top" id="enfoque" aria-labelledby="t-manifest">
+  <div class="manifest__stick">
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow"><span class="eyebrow__line"></span>01 — Lo que nos mueve</p>
+      <h2 class="sr-only" id="t-manifest">Lo que nos mueve</h2>
+      <p class="manifest__text" id="manifestText">Ver bien no es un lujo: es la base de todo lo demás. Leer, trabajar, manejar, disfrutar. En Opticentro Toluca cuidamos tu vista con <span class="key">calidad</span>, <span class="key">compromiso</span> y <span class="key">garantía</span>, en pleno Centro de Toluca.</p>
+      <a class="link-arrow" href="#contacto" data-wa="Hola, quiero que revisen mi vista en Opticentro Toluca."><span>Quiero que revisen mi vista</span><i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 · SERVICIOS ============ -->
+<section class="sec servicios" id="servicios" aria-labelledby="t-serv">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>02 — Servicios</p>
+      <h2 class="h2" id="t-serv" data-reveal="line"><span class="ln"><span>Tres formas de</span></span><span class="ln"><span>cuidar tu vista.</span></span></h2>
+      <p class="lead" data-reveal="fade-up">Todo lo que necesitas, bajo el mismo toldo.</p>
+    </header>
+
+    <div class="stack">
+      <article class="scard" style="--n:0">
+        <div class="scard__in" data-tilt>
+          <div class="scard__media">
+            <img src="https://images.pexels.com/photos/6749734/pexels-photo-6749734.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Optometrista realizando un examen de la vista con un foróptero" width="1200" height="800" loading="lazy" style="object-position:50% 40%">
+            <div class="snellen" aria-hidden="true"><span class="sn sn1">E</span><span class="sn sn2">F P</span><span class="sn sn3">T O Z</span><span class="sn sn4">L P E D</span></div>
+          </div>
+          <div class="scard__body">
+            <p class="tag">01 / Optometría</p>
+            <h3 class="h3">Un examen que empieza por escucharte.</h3>
+            <p>Revisamos tu visión y te explicamos cada resultado con claridad, para que sepas exactamente qué necesitas.</p>
+            <ul class="ticks"><li>Evaluación de tu agudeza visual</li><li>Explicación clara, sin tecnicismos</li><li>Orientación personalizada</li></ul>
+            <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero agendar mi examen de la vista en Opticentro Toluca." data-magnetic><span>Agendar mi examen de la vista</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" style="--n:1">
+        <div class="scard__in" data-tilt>
+          <div class="scard__media">
+            <img src="https://images.unsplash.com/photo-1556306510-31ca015374b0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Armazón de lentes negro sobre una superficie clara" width="1200" height="800" loading="lazy" style="object-position:50% 50%">
+          </div>
+          <div class="scard__body">
+            <p class="tag">02 / Óptica</p>
+            <h3 class="h3">Armazones que se ven bien y se sienten mejor.</h3>
+            <p>Elige el armazón que va con tu estilo y tu día a día; armamos tus lentes con calidad y respaldo de garantía.</p>
+            <ul class="ticks"><li>Armazones para cada estilo</li><li>Lentes armados con calidad</li><li>Pregunta por la garantía en tienda</li></ul>
+            <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero estrenar lentes. ¿Me orientan con armazones y lentes?" data-magnetic><span>Quiero estrenar lentes</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="scard" style="--n:2">
+        <div class="scard__in" data-tilt>
+          <div class="scard__media scard__media--lens" role="img" aria-label="Ilustración de un lente de contacto translúcido dentro de una gota">
+            <svg class="cl" viewBox="0 0 400 400" aria-hidden="true">
+              <defs>
+                <linearGradient id="dropG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FD8FF" stop-opacity=".55"/><stop offset="1" stop-color="#5559D9" stop-opacity=".25"/></linearGradient>
+                <radialGradient id="lensG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".7" stop-color="#8FD8FF" stop-opacity=".25"/><stop offset="1" stop-color="#5559D9" stop-opacity=".35"/></radialGradient>
+                <clipPath id="dropClip"><path d="M200 40C270 140 330 200 330 262a130 130 0 0 1-260 0C70 200 130 140 200 40Z"/></clipPath>
+              </defs>
+              <path d="M200 40C270 140 330 200 330 262a130 130 0 0 1-260 0C70 200 130 140 200 40Z" fill="url(#dropG)" stroke="#8FD8FF" stroke-width="3"/>
+              <g class="cl__lens">
+                <circle cx="200" cy="268" r="82" fill="url(#lensG)" stroke="#8FD8FF" stroke-width="3"/>
+                <circle cx="200" cy="268" r="62" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+                <circle cx="200" cy="268" r="44" fill="none" stroke="#8FD8FF" stroke-opacity=".7" stroke-width="2"/>
+                <circle cx="200" cy="268" r="26" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+                <circle cx="200" cy="268" r="14" fill="#0B0E3D" fill-opacity=".7"/>
+              </g>
+              <g clip-path="url(#dropClip)"><ellipse class="cl__spec" cx="150" cy="170" rx="16" ry="62" fill="#fff" fill-opacity=".5" transform="rotate(25 150 170)"/></g>
+              <circle class="cl__d cl__d1" cx="60" cy="360" r="7" fill="#8FD8FF" fill-opacity=".7"/>
+              <circle class="cl__d cl__d2" cx="340" cy="370" r="5" fill="#fff" fill-opacity=".6"/>
+              <circle class="cl__d cl__d3" cx="110" cy="380" r="4" fill="#8FD8FF" fill-opacity=".6"/>
+              <circle class="cl__d cl__d4" cx="300" cy="350" r="8" fill="#5559D9" fill-opacity=".6"/>
+            </svg>
+          </div>
+          <div class="scard__body">
+            <p class="tag">03 / Contactología</p>
+            <h3 class="h3">Lentes de contacto para moverte libre.</h3>
+            <p>Te orientamos para elegir y adaptarte a tus lentes de contacto con comodidad.</p>
+            <ul class="ticks"><li>Orientación para elegir</li><li>Acompañamiento en tu adaptación</li><li>Atención en el Centro de Toluca</li></ul>
+            <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero información sobre lentes de contacto en Opticentro Toluca." data-magnetic><span>Quiero mis lentes de contacto</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 · LA DIFERENCIA ============ -->
+<section class="sec dark diferencia curve-top" id="diferencia" aria-labelledby="t-dif">
+  <div class="wrap dif__grid">
+    <div class="dif__text">
+      <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>03 — La diferencia</p>
+      <h2 class="h2" id="t-dif" data-reveal="blur-in">Del borroso al nítido, en un gesto.</h2>
+      <p class="lead" data-reveal="fade-up">Arrastra y compara cómo cambia todo cuando ves con foco. Después, ven y que te lo midan de verdad.</p>
+      <ol class="chart" aria-hidden="true" data-reveal="fade-up">
+        <li style="--s:3.1rem">E</li>
+        <li style="--s:2.5rem">F P</li>
+        <li style="--s:2rem">T O Z</li>
+        <li style="--s:1.55rem">L P E D</li>
+        <li style="--s:1.2rem">P E C F D</li>
+        <li style="--s:.95rem">E D F C Z P</li>
+      </ol>
+      <a class="btn btn--primary" href="#contacto" data-wa="Hola, tengo dudas sobre mi vista y quiero que me orienten en Opticentro Toluca." data-magnetic><span>Quiero salir de dudas</span></a>
+    </div>
+    <div class="dif__cmpwrap" data-reveal="scale-in">
+      <div class="cmp" id="cmp" style="--pos:50%;--cut:50%">
+        <div class="cmp__base"><img src="assets/img/vitrina-opticentro.jpg" alt="Vitrina de Opticentro Toluca con armazones, vista con foco" width="700" height="440" loading="lazy"></div>
+        <div class="cmp__top"><div class="cmp__clip"><img src="assets/img/vitrina-opticentro.jpg" alt="" width="700" height="440" loading="lazy"></div></div>
+        <span class="cmp__lab cmp__lab--l">Sin foco</span>
+        <span class="cmp__lab cmp__lab--r">Con foco</span>
+        <span class="cmp__handle" aria-hidden="true"><svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg></span>
+        <input class="cmp__range" type="range" min="0" max="100" value="50" aria-label="Comparar vista borrosa y vista nítida">
+      </div>
+      <p class="note">Simulación ilustrativa; no sustituye un examen de la vista.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 · PILARES ============ -->
+<section class="sec pilares curve-top" id="pilares" aria-labelledby="t-pil">
+  <div class="wrap pil__grid">
+    <div class="pil__side">
+      <p class="eyebrow"><span class="eyebrow__line"></span>04 — Nuestra promesa</p>
+      <h2 class="h2" id="t-pil" data-reveal="blur-in">Calidad, Compromiso y Garantía.</h2>
+      <p class="lead" data-reveal="fade-up">Tres palabras que firmamos con cada par de lentes.</p>
+    </div>
+    <div class="pil__list" id="pilList">
+      <svg class="pil__line" viewBox="0 0 20 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M10 0V100" stroke="#DDE0F2" stroke-width="2" vector-effect="non-scaling-stroke"/>
+        <path id="pilPath" d="M10 0V100" pathLength="1" stroke="#2E3192" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <article class="pilar">
+        <span class="pilar__dot" aria-hidden="true"></span>
+        <span class="pilar__num" aria-hidden="true">01</span>
+        <h3 class="h3">Calidad</h3>
+        <p>Armazones y lentes elegidos con criterio. Lo que usas todos los días merece ser bueno.</p>
+      </article>
+      <article class="pilar">
+        <span class="pilar__dot" aria-hidden="true"></span>
+        <span class="pilar__num" aria-hidden="true">02</span>
+        <h3 class="h3">Compromiso</h3>
+        <p>Te escuchamos, te explicamos y te acompañamos. Tu vista no es un trámite.</p>
+      </article>
+      <article class="pilar">
+        <span class="pilar__dot" aria-hidden="true"></span>
+        <span class="pilar__num" aria-hidden="true">03</span>
+        <h3 class="h3">Garantía</h3>
+        <p>Respaldamos lo que te entregamos. Pregunta en tienda por las condiciones de cada producto.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 · PROCESO ============ -->
+<section class="proceso dark curve-top" id="proceso" aria-labelledby="t-proc">
+  <div class="proceso__stage">
+    <div class="wrap proceso__head">
+      <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>05 — Cómo trabajamos</p>
+      <h2 class="h2" id="t-proc" data-reveal="blur-in">De la duda a la nitidez en cuatro pasos.</h2>
+    </div>
+    <div class="proceso__ruler" aria-hidden="true"><div class="ruler__marks"></div><span class="ruler__ring" id="rulerRing"></span></div>
+    <div class="proceso__bignum" id="bigNum" aria-hidden="true">01</div>
+    <div class="proceso__viewport">
+      <ol class="proceso__track" id="procTrack">
+        <li class="pcard" data-reveal="blur-in"><span class="pcard__n" aria-hidden="true">01</span><h3 class="h3">Escríbenos</h3><p>Cuéntanos por WhatsApp qué necesitas. Sin formularios eternos.</p></li>
+        <li class="pcard" data-reveal="blur-in"><span class="pcard__n" aria-hidden="true">02</span><h3 class="h3">Visítanos</h3><p>Ven a Nicolás Bravo Sur 117A, en el Centro de Toluca, dentro de nuestro horario.</p></li>
+        <li class="pcard" data-reveal="blur-in"><span class="pcard__n" aria-hidden="true">03</span><h3 class="h3">Elige con calma</h3><p>Te orientamos para escoger tus armazones y lentes, o tus lentes de contacto.</p></li>
+        <li class="pcard" data-reveal="blur-in"><span class="pcard__n" aria-hidden="true">04</span><h3 class="h3">Sal viendo mejor</h3><p>Calidad, compromiso y garantía respaldan lo que te llevas.</p></li>
+        <li class="pcard pcard--cta" data-reveal="blur-in"><h3 class="h3">¿Empezamos?</h3><a class="btn btn--primary" href="#contacto" data-wa="Hola, estoy listo para empezar. Quiero información de Opticentro Toluca." data-magnetic><span>Estoy listo para empezar</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 · FACHADA ============ -->
+<section class="fachada" id="visitanos" aria-labelledby="t-fach">
+  <div class="fachada__stage" id="fachStage">
+    <div class="fachada__media">
+      <div class="fachada__kb"><img src="assets/img/fachada-opticentro-toluca.jpg" alt="Fachada de Ópticas Opticentro Toluca con su toldo rojo y vitrinas en Nicolás Bravo Sur" width="1600" height="900" loading="lazy"></div>
+      <button class="hot" style="--x:50%;--y:44%" type="button" aria-label="Toldo rojo"><i></i><span>Toldo rojo</span></button>
+      <button class="hot" style="--x:28%;--y:62%" type="button" aria-label="Entrada"><i></i><span>Entrada</span></button>
+      <button class="hot" style="--x:72%;--y:64%" type="button" aria-label="Vitrinas"><i></i><span>Vitrinas</span></button>
+    </div>
+    <h2 class="fachada__title" id="t-fach"><span class="ft ft1">Búscanos bajo</span><span class="ft ft2">el toldo rojo.</span></h2>
+    <div class="fachada__card glass" id="fachCard">
+      <p class="tag tag--light">Ópticas Opticentro Toluca</p>
+      <address>Nicolás Bravo Sur 117A, Centro, Toluca, México, C.P. 50000</address>
+      <p><span class="status" data-status>Consultando horario…</span></p>
+      <a class="btn btn--primary btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Nicol%C3%A1s%20Bravo%20Sur%20117A%20Centro%20Toluca" target="_blank" rel="noopener" data-magnetic><span>Cómo llegar</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 · ARMAZONES ============ -->
+<section class="sec armazones" id="armazones" aria-labelledby="t-arm">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>06 — Armazones</p>
+      <h2 class="h2" id="t-arm" data-reveal="blur-in">Un armazón para cada historia.</h2>
+      <p class="lead" data-reveal="fade-up">Pasa a probártelos: el que te hace sentir tú, ese es.</p>
+    </header>
+  </div>
+  <div class="rows">
+    <div class="row row--a"><div class="row__track" data-loop><div class="row__set">
+      <figure class="frame"><img src="assets/img/vitrina-opticentro.jpg" alt="Vitrina de Opticentro Toluca con armazones exhibidos" width="700" height="440" loading="lazy"><figcaption>Nuestra vitrina, en Nicolás Bravo Sur</figcaption></figure>
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1614715838608-dd527c46231d?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Armazón de lentes plateado sobre fondo claro" width="800" height="600" loading="lazy"></figure>
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1758552322632-ba288778c770?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Tres armazones de lentes sobre fondo oscuro" width="800" height="600" loading="lazy"></figure>
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Lentes transparentes sobre un libro" width="800" height="600" loading="lazy"></figure>
+    </div></div></div>
+    <div class="row row--b"><div class="row__track" data-loop><div class="row__set">
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Armazón de lentes negro sobre una superficie de madera" width="800" height="600" loading="lazy"></figure>
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1534078477103-9f6a18b3a5e2?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Colección de lentes de distintos estilos" width="800" height="600" loading="lazy"></figure>
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1603578119639-798b8413d8d7?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Armazón de lentes negro y café" width="800" height="600" loading="lazy"></figure>
+      <figure class="frame"><img src="https://images.unsplash.com/photo-1517948430535-1e2469d314fe?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Persona sosteniendo unos lentes" width="800" height="600" loading="lazy"></figure>
+    </div></div></div>
+  </div>
+  <div class="wrap arm__foot">
+    <p class="note">Imágenes ilustrativas.</p>
+    <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero probarme armazones en Opticentro Toluca." data-magnetic><span>Quiero probarme armazones</span></a>
+  </div>
+</section>
+
+<!-- ============ S9 · TU DÍA ============ -->
+<section class="sec dia" id="tu-dia" aria-labelledby="t-dia">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>07 — Tu día a día</p>
+      <h2 class="h2" id="t-dia" data-reveal="blur-in">Cuéntanos cómo vives y te orientamos.</h2>
+    </header>
+    <div class="dia__grid">
+      <fieldset class="dia__chips" data-reveal="fade-up">
+        <legend class="sr-only">Elige cómo es tu día a día</legend>
+        <label class="dchip"><input type="radio" name="dia" value="0" data-label="Trabajo y pantallas" data-serv="Examen de la vista" checked><span>Trabajo y pantallas</span></label>
+        <label class="dchip"><input type="radio" name="dia" value="1" data-label="Manejo y ciudad" data-serv="Examen de la vista"><span>Manejo y ciudad</span></label>
+        <label class="dchip"><input type="radio" name="dia" value="2" data-label="Estudio y lectura" data-serv="Examen de la vista"><span>Estudio y lectura</span></label>
+        <label class="dchip"><input type="radio" name="dia" value="3" data-label="Deporte y vida activa" data-serv="Lentes de contacto"><span>Deporte y vida activa</span></label>
+      </fieldset>
+      <div class="dia__panel" data-reveal="scale-in" aria-live="polite">
+        <img class="dia__bg" src="https://images.pexels.com/photos/6749756/pexels-photo-6749756.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Optometrista colocando unos lentes de prueba a un paciente" width="1000" height="667" loading="lazy">
+        <div class="dia__duo"></div>
+        <div class="dia__texts">
+          <p class="dia__t is-active">Pasas muchas horas frente a la computadora o el celular. Platícanos cómo es tu jornada y te orientamos sobre qué lentes se adaptan a ti.</p>
+          <p class="dia__t">Entre tráfico, señales y trayectos, quieres ver con claridad. Cuéntanos cómo te mueves y te orientamos sobre la mejor opción para ti.</p>
+          <p class="dia__t">Libros, apuntes y clases largas. Platícanos tu rutina de estudio y te orientamos para elegir lentes que te acompañen con comodidad.</p>
+          <p class="dia__t">Si te mueves mucho, cuéntanos y te orientamos sobre lentes de contacto u opciones cómodas para tu ritmo.</p>
+        </div>
+        <span class="dia__line" aria-hidden="true"></span>
+        <a class="btn btn--primary" id="diaCta" href="#contacto" data-wa="Hola, quiero platicarles mi caso: trabajo y pantallas. ¿Me pueden orientar?" data-magnetic><span>Platícanos mi caso</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 · PREGUNTAS ============ -->
+<section class="sec faq" id="preguntas" aria-labelledby="t-faq">
+  <div class="wrap wrap--narrow">
+    <header class="sec__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>Preguntas frecuentes</p>
+      <h2 class="h2" id="t-faq" data-reveal="blur-in">Lo que más nos preguntan.</h2>
+    </header>
+    <div class="faq__list" data-reveal="fade-up">
+      <details class="qa"><summary><span>¿Dónde están?</span><i aria-hidden="true"></i></summary><div class="qa__a"><div><p>Nicolás Bravo Sur 117A, Centro, Toluca, C.P. 50000, bajo un toldo rojo con el nombre de la óptica.</p></div></div></details>
+      <details class="qa"><summary><span>¿Cuál es su horario?</span><i aria-hidden="true"></i></summary><div class="qa__a"><div><p>Lunes a viernes de 10:00 a 15:00 y de 16:00 a 19:00; sábados de 10:00 a 16:00.</p></div></div></details>
+      <details class="qa"><summary><span>¿Qué servicios ofrecen?</span><i aria-hidden="true"></i></summary><div class="qa__a"><div><p>Óptica, optometría y contactología.</p></div></div></details>
+      <details class="qa"><summary><span>¿Cómo agendo o consulto?</span><i aria-hidden="true"></i></summary><div class="qa__a"><div><p>Escríbenos por WhatsApp con tu nombre y lo que necesitas y acordamos tu visita.</p></div></div></details>
+      <details class="qa"><summary><span>¿Tienen garantía?</span><i aria-hidden="true"></i></summary><div class="qa__a"><div><p>Nuestro lema es Calidad, Compromiso y Garantía; pregunta en tienda por las condiciones de cada producto.</p></div></div></details>
+      <details class="qa"><summary><span>¿Puedo ir sin avisar?</span><i aria-hidden="true"></i></summary><div class="qa__a"><div><p>Escríbenos por WhatsApp para confirmar disponibilidad antes de venir.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 · CTA FINAL ============ -->
+<section class="final dark curve-top" id="listo" aria-labelledby="t-final" data-reveal="flag">
+  <canvas class="final__canvas" aria-hidden="true"></canvas>
+  <div class="final__rays" aria-hidden="true"></div>
+  <div class="final__iso" aria-hidden="true">
+    <svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+    <svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+    <svg class="iso" viewBox="0 0 380 250" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><use href="#iso"/></svg>
+  </div>
+  <div class="final__photo" aria-hidden="false"><img src="https://images.pexels.com/photos/6749722/pexels-photo-6749722.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Hombre sonriendo con unos lentes de prueba en una óptica" width="1400" height="933" loading="lazy"></div>
+  <div class="wrap final__in">
+    <h2 class="final__title" id="t-final">Tu próxima vista nítida empieza con un mensaje.</h2>
+    <p class="lead">Escríbenos, cuéntanos qué necesitas y te esperamos en el Centro de Toluca.</p>
+    <div class="final__ctas">
+      <a class="btn btn--primary btn--xl pulse" href="#contacto" data-wa="Hola, estoy listo para ver mejor. Quiero información de Opticentro Toluca." data-magnetic><span>Estoy listo para ver mejor</span></a>
+      <a class="link-arrow link-arrow--light" href="#contacto"><span>O déjanos tus datos en el formulario</span><i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 · CONTACTO ============ -->
+<section class="sec contacto curve-top" id="contacto" aria-labelledby="t-cont">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>08 — Visítanos</p>
+      <h2 class="h2" id="t-cont" data-reveal="blur-in">Pasa a vernos. O escríbenos primero.</h2>
+    </header>
+    <figure class="toldo" data-reveal="fade-up">
+      <img src="assets/img/toldo-opticentro.jpg" alt="Toldo rojo con el rótulo de Ópticas Opticentro Toluca" width="1200" height="200" loading="lazy" id="toldoImg">
+      <figcaption>Así nos reconoces</figcaption>
+    </figure>
+
+    <div class="cont__grid">
+      <div class="cont__info card-night" data-reveal="fade-up">
+        <p class="tag tag--light">Ópticas Opticentro Toluca</p>
+        <address>Nicolás Bravo Sur 117A, Centro, Toluca, México, C.P. 50000</address>
+        <p><span class="status" data-status>Consultando horario…</span></p>
+        <table class="hours">
+          <caption class="sr-only">Horario de atención</caption>
+          <tbody>
+            <tr data-days="1,2,3,4,5"><th scope="row">Lun – Vie</th><td>10:00 – 15:00 y 16:00 – 19:00</td></tr>
+            <tr data-days="6"><th scope="row">Sábado</th><td>10:00 – 16:00</td></tr>
+          </tbody>
+        </table>
+        <ul class="cont__links">
+          <li><a href="https://www.facebook.com/search/top?q=Opticentro%20toluca" target="_blank" rel="noopener">Facebook · Opticentro toluca</a></li>
+          <li data-wa-only><a href="#contacto" data-wa="Hola, quiero información sobre sus servicios de óptica." data-wa-num>WhatsApp · +52 722 404 4028</a></li>
+        </ul>
+        <a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Nicol%C3%A1s%20Bravo%20Sur%20117A%20Centro%20Toluca" target="_blank" rel="noopener"><span>Cómo llegar</span></a>
+        <iframe class="map" title="Mapa de Ópticas Opticentro Toluca en Nicolás Bravo Sur 117A, Toluca" src="https://www.google.com/maps?q=Nicol%C3%A1s+Bravo+Sur+117A+Centro+Toluca&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="membrete"><img src="assets/logo-membrete.jpg" alt="Logotipo de Opticentro Toluca: Calidad, Compromiso y Garantía" width="800" height="370" loading="lazy"></div>
+      </div>
+
+      <form class="form" id="form" novalidate data-reveal="fade-up">
+        <h3 class="h3">Cuéntanos qué necesitas</h3>
+        <div class="field">
+          <input id="f-nombre" name="nombre" type="text" placeholder=" " autocomplete="name" required>
+          <label for="f-nombre">Nombre*</label>
+          <small class="field__err" aria-live="polite"></small>
+        </div>
+        <div class="field field--select">
+          <select id="f-serv" name="servicio" required>
+            <option value="" selected disabled>Elige una opción</option>
+            <option>Examen de la vista</option>
+            <option>Armazones y lentes</option>
+            <option>Lentes de contacto</option>
+            <option>Otra cosa</option>
+          </select>
+          <label for="f-serv">¿Qué necesitas?*</label>
+          <small class="field__err" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <textarea id="f-msg" name="mensaje" rows="4" placeholder=" "></textarea>
+          <label for="f-msg">Cuéntanos más (opcional)</label>
+        </div>
+        <button class="btn btn--primary btn--xl" type="submit" data-magnetic><span>Enviar mi mensaje por WhatsApp</span></button>
+        <p class="note" id="formNote">Se abre WhatsApp con tu mensaje listo.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer dark" aria-label="Pie de página">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <div class="membrete membrete--sm"><img src="assets/logo-membrete.jpg" alt="Logotipo de Opticentro Toluca" width="800" height="370" loading="lazy"></div>
+      <p class="footer__lema">Calidad, Compromiso y Garantía</p>
+    </div>
+    <nav aria-label="Pie"><h3 class="footer__h">Navega</h3>
+      <ul><li><a href="#enfoque">Enfoque</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul>
+    </nav>
+    <div><h3 class="footer__h">Horarios</h3>
+      <p>Lun – Vie: 10:00 – 15:00 y 16:00 – 19:00</p><p>Sábado: 10:00 – 16:00</p>
+    </div>
+    <div><h3 class="footer__h">Encuéntranos</h3>
+      <address>Nicolás Bravo Sur 117A, Centro,<br>Toluca, México, C.P. 50000</address>
+      <p><a href="https://www.facebook.com/search/top?q=Opticentro%20toluca" target="_blank" rel="noopener">Facebook · Opticentro toluca</a></p>
+    </div>
+  </div>
+  <div class="footer__word" aria-hidden="true" data-reveal="flag"><span id="footWord">OPTICENTRO</span></div>
+  <p class="footer__copy">© 2026 Ópticas Opticentro Toluca · Calidad, Compromiso y Garantía</p>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<div class="wa" id="waFloat">
+  <span class="wa__label" id="waLabel">¿Te ayudamos a ver mejor?</span>
+  <a class="wa__btn" href="#contacto" data-wa="Hola, quiero información sobre sus servicios de óptica." aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 3C9.4 3 4.02 8.37 4.02 15c0 2.12.55 4.18 1.6 6L4 28l7.17-1.88A12 12 0 0 0 16.04 27C22.67 27 28.06 21.63 28.06 15S22.67 3 16.04 3Zm0 21.96c-1.8 0-3.56-.49-5.1-1.4l-.37-.22-3.82 1 1.02-3.72-.24-.38A9.93 9.93 0 0 1 6.05 15c0-5.5 4.49-9.97 9.99-9.97S26.03 9.5 26.03 15s-4.49 9.96-9.99 9.96Zm5.47-7.46c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
